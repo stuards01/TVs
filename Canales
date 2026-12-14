@@ -23,7 +23,7 @@ https://channel1-tva.duin.dev/streaming/stream.m3u8?token=eyJhbGciOiJIUzI1NiIsIn
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="NOTICIAS", CANAL DE LAS ESTRELLAS
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-#EXTINF:-1 group-title="NOTICIAS", CNN
+#EXTINF:-1 group-title="NOTICIAS", CNN ESPAÑOL
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="NOTICIAS", TELEMAX MX
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
