@@ -19,6 +19,8 @@ http://187.245.231.226:8000/play/a0uz/index.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="NOTICIAS", CANAL DE LAS ESTRELLAS
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
+#EXTINF:-1 group-title="NOTICIAS", CNN
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="NOTICIAS", TELEMAX MX
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 #EXTINF:-1 group-title="NOTICIAS", TELEMUNDO
@@ -35,12 +37,18 @@ http://45.166.93.156:9999/play/a0ff/index.m3u8
 https://smmc.me:5443/hls/abr/master.m3u8
 #EXTINF:-1 group-title="NOTICIAS", 3ABN LATINO
 https://3abn.tulixcdn.com/3abn2/Lat_live/smil:Lat_live.smil/chunklist_w2122646246_b728000_slen.m3u8?nimblesessionid=904374692
+#EXTINF:-1 group-title="NOTICIAS", CANAL DIOCESANO
+https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
+#EXTINF:-1 group-title="NOTICIAS", EWTN
+http://38.250.174.39:8199/play/a02y/index.m3u8
 #EXTINF:-1 group-title="ANIME", CARTOONITO
 http://45.173.12.70:8000/play/a0hh
 #EXTINF:-1 group-title="ANIME", DISCOVERY KIDS
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 group-title="ANIME", DISNEY JR
 http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 group-title="ANIME", NICK JR
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 group-title="ANIME", CARTOON NETWORK
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 group-title="ANIME", NICKELODEON
@@ -61,20 +69,28 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", DISCOVERY CHANNEL
 http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", DISCOVERY SCI
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", HGTV
 http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", HISTORY CHANNEL
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", H&H
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", ID
+http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", NATGEO
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", TLC
+http://38.134.250.110:8000/play/a00n/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", COMEDIA CENTRAL
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", DISTRITO COMEDIA
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", AZTECA CINEMA CLASICO
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", CINE MEMORIAS SERIES
+http://190.60.41.52:25000/play/a053/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", ADRENALINA PURA TV
 https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", AMC SERIES
@@ -85,6 +101,9 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", CINECANAL
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", CINEMAX
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", DE PELICULA
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", FX
@@ -101,6 +120,8 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", HBO POP
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", MAXCINE
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", MULTIPREMIER
 http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", SONY
@@ -161,10 +182,18 @@ http://45.134.141.161:2200/ARG/TNT/index.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 #EXTINF:-1 group-title="MUSICA", BANDAMAX
 http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 group-title="MUSICA", CLARO MUSICA
+http://45.171.64.30:6060/play/a010
 #EXTINF:-1 group-title="MUSICA", FIESTA FM
 https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 #EXTINF:-1 group-title="MUSICA", HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1 group-title="MUSICA", MI MUSICA POPULAR
+http://45.226.205.96:48000/play/a0f8/index.m3u8
+#EXTINF:-1 group-title="MUSICA", MI MUSICA SALSA
+http://38.134.250.110:8000/play/a02m/index.m3u8
+#EXTINF:-1 group-title="MUSICA", MTV
+https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 group-title="MUSICA", TDN MEDIOS
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 #EXTINF:-1 group-title="MUSICA", TOTAL MUSIC 2000
