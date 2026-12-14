@@ -15,7 +15,7 @@ http://200.115.120.1:8000/play/ca066/index.m3u8
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 group-title="NOTICIAS", AZTECA 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
-#EXTINF:-1 group-title="NOTICIAS", AZTECA GUATE
+#EXTINF:-1 group-title="NOTICIAS", AZTECA GUATEMALA
 #EXTVLCOPT:http-referrer=https://play.tvaztecaguate.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 https://channel1-tva.duin.dev/streaming/stream.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb3VudHJ5IjoiR1QiLCJjb250ZW50SWQiOiIzNDQ1IiwidXNlcklkIjoiYW5vbjMxMjQ3ODQyNjY4OGZmNDUxM2E5NWEwYmY5MWQzZmMwYmM5NTkwYmQxNSIsImlwIjoiMTg2LjY0LjEwOC4xMzgiLCJkZXZpY2VJZCI6Ijg4ZmY0NTEzYTk1YTBiZjkxZDNmYzBiYzk1OTBiZDE1IiwianRpIjoiY2YxYjQ1YTctNzEwYy00M2ZhLWIxMmYtN2ZkNjcxNjY5NzQxIiwiY2hhbm5lbCI6IlRWIENhbmFsIDEiLCJpYXQiOjE3OTcyODMxOTgsImV4cCI6MTc5NzMwMjk5OH0.b-6ieNjbFBCZMMfY-aiKJphAG2lgh0iyuZa9Wsiiv3g
