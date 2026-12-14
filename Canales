@@ -103,7 +103,6 @@ https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", CINEMAX
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", DE PELICULA
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", FX
