@@ -93,6 +93,8 @@ http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 http://190.60.41.52:25000/play/a053/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", ADRENALINA PURA TV
 https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", AMC 
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", AMC SERIES
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", AXN
