@@ -15,6 +15,8 @@ http://200.115.120.1:8000/play/ca066/index.m3u8
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 group-title="NOTICIAS", AZTECA 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 group-title="NOTICIAS", TV Azteca Guate
+https://alba-gt-azteca-azteca.stream.mediatiquestream.com/index.m3u8
 #EXTINF:-1 group-title="NOTICIAS", CANAL 5MX
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="NOTICIAS", CANAL DE LAS ESTRELLAS
@@ -39,6 +41,8 @@ https://smmc.me:5443/hls/abr/master.m3u8
 https://3abn.tulixcdn.com/3abn2/Lat_live/smil:Lat_live.smil/chunklist_w2122646246_b728000_slen.m3u8?nimblesessionid=904374692
 #EXTINF:-1 group-title="NOTICIAS", CANAL DIOCESANO
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
+#EXTINF:-1 group-title="NOTICIAS", EL SEMBRADOR
+http://168.196.127.137:6001/play/a071/index.m3u8
 #EXTINF:-1 group-title="NOTICIAS", EWTN
 http://38.250.174.39:8199/play/a02y/index.m3u8
 #EXTINF:-1 group-title="ANIME", CARTOONITO
