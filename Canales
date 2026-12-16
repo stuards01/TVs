@@ -11,14 +11,14 @@ http://168.196.127.137:6001/play/a064/index.m3u8
 https://fast.streamingcws30.com/antigua/videoantigua/playlist.m3u8
 #EXTINF:-1 group-title="NOTICIAS", GUATEVISION
 http://200.115.120.1:8000/play/ca066/index.m3u8
-#EXTINF:-1 group-title="NOTICIAS", CANAL 13 ESQUIPULAS
-https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
-#EXTINF:-1 group-title="NOTICIAS", CNN ESPAÑOL
+#EXTINF:-1 group-title="NOTICIAS", CNN
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="NOTICIAS", TELEMUNDO
 https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8
 #EXTINF:-1 group-title="NOTICIAS", TELEMUNDO INTERNACIONAL
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO", CANAL 13 ESQUIPULAS
+https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 group-title="ENTRETENIMIENTO", AZTECA 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 #EXTINF:-1 group-title="ENTRETENIMIENTO", CANAL 5MX
@@ -29,24 +29,20 @@ http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 #EXTINF:-1 group-title="ENTRETENIMIENTO", TELENOVELAS
 http://167.249.23.102:8000/play/a0g8/index.m3u8
-#EXTINF:-1 group-title="ENTRETENIMIENTO", COMEDIA CENTRAL
-https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
-#EXTINF:-1 group-title="ENTRETENIMIENTO", DISTRITO COMEDIA
-http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 group-title="RELIGIOSOS", RHEMA TV
+#EXTINF:-1 group-title="RELIGIOSO", RHEMA TV
 http://45.166.93.156:9999/play/a0ff/index.m3u8
-#EXTINF:-1 group-title="RELIGIOSOS",Canal 27
+#EXTINF:-1 group-title="RELIGIOSO",Canal 27
 #EXTVLCOPT:http-referrer=https://canal27.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://smmc.me:5443/hls/abr/master.m3u8
-#EXTINF:-1 group-title="RELIGIOSOS", 3ABN LATINO
+#EXTINF:-1 group-title="RELIGIOSO", 3ABN LATINO
 https://3abn.tulixcdn.com/3abn2/Lat_live/smil:Lat_live.smil/chunklist_w2122646246_b728000_slen.m3u8?nimblesessionid=904374692
-#EXTINF:-1 group-title="RELIGIOSOS", CANAL DIOCESANO
+#EXTINF:-1 group-title="RELIGIOSO", CANAL DIOCESANO
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
-#EXTINF:-1 group-title="RELIGIOSOS", EL SEMBRADOR
-http://168.196.127.137:6001/play/a071/index.m3u8
-#EXTINF:-1 group-title="RELIGIOSOS", EWTN
+#EXTINF:-1 group-title="RELIGIOSO", EWTN
 http://38.250.174.39:8199/play/a02y/index.m3u8
+#EXTINF:-1 group-title="ANIME", CARTOONITO
+http://45.173.12.70:8000/play/a0hh
 #EXTINF:-1 group-title="ANIME", DISCOVERY KIDS
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 group-title="ANIME", DISNEY JR
@@ -57,7 +53,7 @@ https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 group-title="ANIME", NICKELODEON
 http://181.78.79.131:8000/play/a0qm
-#EXTINF:-1 group-title="ANIME", DISNEY CHANNEL
+#EXTINF:-1 group-title="ANIME",DISNEY CHANNEL
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1 group-title="ANIME", MAX ANIME
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
@@ -87,6 +83,10 @@ http://38.250.174.39:8199/play/a03f/index.m3u8
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 group-title="DOCUMENTALES", TLC
 http://38.134.250.110:8000/play/a00n/index.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO", COMEDIA CENTRAL
+https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
+#EXTINF:-1 group-title="ENTRETENIMIENTO", DISTRITO COMEDIA
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", AZTECA CINEMA CLASICO
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", CINE MEMORIAS SERIES
@@ -141,6 +141,8 @@ http://15.204.246.24:8080/UniversalHD/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 #EXTINF:-1 group-title="PELICULAS Y SERIES", XTREMA ACCION
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 group-title="PELICULAS Y SERIES", ENT EXTREME
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="DEPORTES", BEIN SPORTS
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 group-title="DEPORTES", CLARO SPORTS
@@ -163,6 +165,8 @@ http://181.78.106.127:5000/play/a009/index.m3u8
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 group-title="DEPORTES", FOX SPORTS
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 group-title="DEPORTES", MULTIVISION SPORTS GUATE
+https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
 #EXTINF:-1 group-title="DEPORTES", NFL CHANNEL
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 group-title="DEPORTES", PLUTO TV DEPORTES
@@ -179,8 +183,6 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 group-title="MUSICA", CLARO MUSICA
 http://45.171.64.30:6060/play/a010
-#EXTINF:-1 group-title="MUSICA", ENT EXTREME
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="MUSICA", FIESTA FM
 https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 #EXTINF:-1 group-title="MUSICA", HTV
@@ -189,15 +191,13 @@ http://45.171.64.30:6060/play/a012/index.m3u8
 http://45.226.205.96:48000/play/a0f8/index.m3u8
 #EXTINF:-1 group-title="MUSICA", MI MUSICA SALSA
 http://38.134.250.110:8000/play/a02m/index.m3u8
-#EXTINF:-1 group-title="MUSICA", MTV MUSIS
+#EXTINF:-1 group-title="MUSICA", MTV
 https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
-#EXTINF:-1 group-title="MUSICA", MULTIVISION MUSICA
-https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
-#EXTINF:-1 group-title="TV REGIONAL", TDN MEDIOS
+#EXTINF:-1 group-title="MUSICA", TDN MEDIOS
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 #EXTINF:-1 group-title="MUSICA", TOTAL MUSIC 2000
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="MUSICA", TV EXITOS
-https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 #EXTINF:-1 group-title="MUSICA", TURISMO TV
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
+#EXTINF:-1 group-title="MUSICA", TV EXITOS
+https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
